@@ -1,0 +1,14 @@
+# KiCad backup files
+*-backups/
+*.bak
+*~
+# KiCad lock files
+*.lck
+# KiCad local settings
+*.kicad_prl
+# KiCad auto-saved files
+*_autosave*
+# Footprint cache
+fp-info-cache
+# Custom scratch folder
+scratch/
